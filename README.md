@@ -117,58 +117,182 @@ Integrated frontend components and applications into Drupal-based projects.
 🌟 Selected Professional Projects
 
 A selection of enterprise applications and solutions I've contributed to at AIDIA.
+💼 Professional Projects
 
-📱 Native Android Warehouse Management App
+Enterprise applications and software solutions I've contributed to at AIDIA, working across frontend development, application architecture and API integration.
 
-<badge color="success">Ongoing</badge>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Native, offline-first Android application for warehouse management in a medical laboratory, designed for Zebra devices.
+📱 Android Warehouse Management
 
-Technologies: Kotlin · MVVM · Room · Coroutines · Flow · Retrofit · Hilt · DataWedge
+Native Mobile Application
 
-📂 Multi-tenant Document Management Platform
+ONGOING
 
-Contributed to frontend development, design system implementation, API integration and data validation.
+Offline-first Android application for warehouse management in a medical laboratory, designed for Zebra devices.
 
-Technologies: Nuxt 4 · Vue · TypeScript · PrimeVue · Zod · Playwright
+My contribution
 
-🤖 Enterprise AI Assistant Platform
+Native Android development
+Offline data persistence and synchronization
+Device integration
 
-Contributed to the web interface, real-time streaming responses and an embeddable chatbot designed for integration into external websites.
+Tech stack
 
-Technologies: Next.js · React · TypeScript · TanStack Query · Zustand
+Kotlin MVVM Room Coroutines Retrofit Hilt DataWedge
 
-🧠 No-code Machine Learning SaaS
+</td>
+<td width="50%" valign="top">
 
-Contributed to the development of a visual neural network editor and interactive metrics dashboards.
+🤖 AI Assistant Platform
 
-Technologies: React 18 · TypeScript · Vite · React Flow · ECharts · Material UI · Docker
+Enterprise AI Solution
 
-🏢 Multi-tenant Real Estate CRM
+Web platform for AI-powered assistants, featuring real-time streaming responses and embeddable chatbots for external websites.
 
-Contributed to multi-role interfaces, real-time messaging and notifications, and Italian/English localization.
+My contribution
 
-Technologies: Nuxt 3 · TypeScript · Pinia · PrimeVue · Pusher
+Frontend development
+Streaming response integration
+Chatbot interface development
 
-♻️ Environmental & Waste Management Platform
+Tech stack
 
-Contributed to workflows for sample management, laboratory analysis, quotations and waste disposal.
+Next.js React TypeScript TanStack Query Zustand
 
-Technologies: Nuxt 3 · TypeScript · Pinia · Vuetify · Docker
+</td>
+</tr>
 
-🔍 AI-powered Visual Inspection Platform
+<tr>
+<td width="50%" valign="top">
 
-Contributed to web interfaces supporting AI-powered quality control processes in industrial manufacturing.
+🧠 Machine Learning SaaS
 
-Technologies: Next.js · React · Docker
+No-code ML Platform
+
+Visual platform for designing neural networks and monitoring Machine Learning model metrics.
+
+My contribution
+
+Visual neural network editor
+Interactive dashboards
+Data visualization
+
+Tech stack
+
+React TypeScript Vite React Flow ECharts Material UI Docker
+
+</td>
+<td width="50%" valign="top">
+
+📂 Document Management Platform
+
+Multi-tenant Enterprise Solution
+
+Document management platform with reusable design components and structured data validation.
+
+My contribution
+
+Frontend development
+Design system implementation
+API integration and data validation
+Automated testing
+
+Tech stack
+
+Nuxt 4 Vue TypeScript PrimeVue Zod Playwright
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🏢 Real Estate CRM
+
+Multi-tenant Business Application
+
+CRM platform for real estate management, featuring multi-role interfaces and real-time communication.
+
+My contribution
+
+Multi-role interface development
+Real-time messaging and notifications
+Italian and English localization
+
+Tech stack
+
+Nuxt 3 TypeScript Pinia PrimeVue Pusher
+
+</td>
+<td width="50%" valign="top">
+
+♻️ Environmental Management Platform
+
+Industry-specific Management Software
+
+Platform for managing environmental workflows, including laboratory samples, analysis, quotations and waste disposal.
+
+My contribution
+
+Business workflow implementation
+Frontend development
+Application integration
+
+Tech stack
+
+Nuxt 3 TypeScript Pinia Vuetify Docker
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🔍 AI Visual Inspection Platform
+
+Industrial Quality Control
+
+Web interfaces for AI-powered visual inspection and quality control in industrial manufacturing.
+
+My contribution
+
+Frontend interface development
+Integration within a Docker-based environment
+
+Tech stack
+
+Next.js React Docker
+
+</td>
+<td width="50%" valign="top">
 
 📦 E-commerce Shipping Automation
 
-Contributed to shipping workflows, courier integrations, role-based authentication and lazy loading.
+Shipping & Logistics Solution
 
-Technologies: Vue.js · Firebase Hosting
+Application for managing e-commerce shipping workflows and courier integrations.
+
+My contribution
+
+Shipping workflow development
+Courier API integrations
+Role-based authentication
+Lazy loading optimization
+
+Tech stack
+
+Vue.js Firebase Hosting
+
+</td>
+</tr>
+</table>
 
 🧑‍💻 Personal Projects
+
+Independent projects developed to explore technologies, build practical solutions and improve my software development skills.
 
 <table>
 <tr>
@@ -176,36 +300,30 @@ Technologies: Vue.js · Firebase Hosting
 
 📝 LavelloList
 
-REST API for task and memo management, featuring user registration and authentication.
+Task & Memo Management API
 
-Tech stack:
+RESTful API for managing personal tasks and memos, with user registration and authentication.
 
-Java
-Spring Boot
-Spring Data JPA
-MySQL
+Tech stack
 
-<a href="https://github.com/alessiopretelli/LavelloList">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+Java Spring Boot Spring Data JPA MySQL
+
+![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat&logo=github&logoColor=white)
 
 </td>
 <td width="50%" valign="top">
 
 🎬 BoolFlix
 
-A movie and TV series discovery web application powered by the TMDB API.
+Movie & TV Discovery App
 
-Tech stack:
+Web application for searching and discovering movies and TV series, powered by the TMDB API.
 
-Vue.js
-JavaScript
-Axios
-TMDB API
+Tech stack
 
-<a href="https://github.com/alessiopretelli/vue-boolflix">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
-</a>
+Vue.js JavaScript Axios TMDB API
+
+![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat&logo=github&logoColor=white)
 
 </td>
 </tr>
