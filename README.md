@@ -164,7 +164,7 @@ A selection of enterprise applications and software solutions I've contributed t
 <td width="50%" valign="top">
 
 #### 📱 Android Warehouse Management
-*Native Mobile Application* · ![Ongoing](https://shields.io)
+*Native Mobile Application* 
 
 Offline-first Android app for warehouse management in a medical laboratory, built for Zebra devices.
 
@@ -174,6 +174,10 @@ Offline-first Android app for warehouse management in a medical laboratory, buil
 * Hardware barcode/DataWedge integration
 
 **Stack:** `Kotlin` `MVVM` `Room` `Coroutines` `Retrofit` `Hilt` `DataWedge`
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=5" />
+</div>
 
 </td>
 <td width="50%" valign="top">
@@ -189,6 +193,10 @@ Web platform for AI-powered assistants with real-time streaming responses and em
 * Embeddable chatbot widget UI
 
 **Stack:** `Next.js` `React` `TypeScript` `TanStack Query` `Zustand`
+
+<div align="left">
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts&perline=5" />
+</div>
 
 </td>
 </tr>
