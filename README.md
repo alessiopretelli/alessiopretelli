@@ -20,8 +20,6 @@
 
 <br/><br/>
 
-<img src="https://vercel.app" width="100%" />
-
 </div>
 
 ## 🚀 About Me
