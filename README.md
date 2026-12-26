@@ -41,86 +41,143 @@ What I do
 🤖 AI & Machine Learning — Contributing to AI-powered products and visual ML platforms.
 📱 Mobile Development — Building native Android applications with Kotlin.
 🧪 Code Quality — Writing maintainable code and implementing automated testing.
-🛠️ Tech Stack
 
-Technologies, frameworks and tools I work with:
+🛠️ Tech Stack & Tools
+
+Technologies and tools I use to design, develop and maintain modern software applications.
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,vite,tailwind,materialui,sass,html,css" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,vite,html,css,sass" />
 
-🧩 State Management & Data
-
-<img src="https://skillicons.dev/icons?i=redux" />
-
-TanStack Query · Zustand · Jotai · Pinia · Zod
-
-🎨 UI & Forms
+UI & Styling
 
 Tailwind CSS · Material UI · PrimeVue · Vuetify · Bootstrap
 
-React Hook Form · VeeValidate
+</td>
+<td width="50%" valign="top">
 
-⚙️ Backend & APIs
+⚙️ Backend Development
 
 <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python" />
 
+APIs & Integration
+
 REST APIs · Spring Data JPA · Real-time Streaming · Pusher
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🧩 State Management & Validation
+
+State Management
+
+TanStack Query · Zustand · Jotai · Pinia
+
+Data Validation
+
+Zod
+
+</td>
+<td width="50%" valign="top">
 
 📱 Mobile Development
 
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ionic" />
 
-MVVM · Room · Coroutines · Flow · Retrofit · Hilt · Capacitor
+Android
 
-🗄️ Database
+MVVM · Room · Coroutines · Flow · Retrofit · Hilt · DataWedge
+
+Cross-platform
+
+Ionic · Capacitor
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+🗄️ Databases & Services
 
 <img src="https://skillicons.dev/icons?i=mysql,firebase" />
 
-🐳 DevOps & Tools
+MySQL · Firebase
 
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea" />
+</td>
+<td width="50%" valign="top">
+
+🐳 DevOps & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux" />
 
 Docker Compose · Traefik · Caddy · Firebase Hosting
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
 
 🧪 Testing & Code Quality
 
 Playwright · ESLint · Prettier
 
-🌐 CMS
+</td>
+<td width="50%" valign="top">
 
-Drupal · WordPress
+🌐 CMS & Development Tools
+
+<img src="https://skillicons.dev/icons?i=wordpress,vscode,idea" />
+
+Drupal · WordPress · VS Code · IntelliJ IDEA
+
+</td>
+</tr>
+</table>
 
 💼 Professional Experience
 Full Stack Developer
 
 AIDIA S.r.l. · Florence, Italy
 
-<text>May 2023 – Present</text>
+May 2023 – Present
 
-Contributing to the development of enterprise-grade, multi-tenant platforms across different business domains.
+Working on the development of enterprise-grade, multi-tenant applications, contributing primarily to frontend engineering while also working across backend integrations and mobile development.
 
-Develop frontend applications using React, Next.js, Vue, Nuxt and TypeScript.
-Build reusable components, design systems and scalable application interfaces.
-Integrate backend APIs, authentication systems, role-based access control and real-time features.
-Contribute to AI assistant platforms, document management systems, CRM solutions and Machine Learning products.
-Develop a native Android warehouse management application using Kotlin.
+Key Responsibilities & Contributions
+
+Frontend Engineering: Develop modern web applications using React, Next.js, Vue, Nuxt and TypeScript, focusing on scalable architectures and maintainable code.
+UI Architecture: Build reusable components, shared design systems and complex application interfaces.
+API & Backend Integration: Integrate REST APIs, authentication flows, role-based access control and real-time communication features.
+Enterprise Solutions: Contribute to the development of AI-powered platforms, Machine Learning products, document management systems and multi-tenant CRM applications.
+Mobile Development: Design and develop a native Android warehouse management application using Kotlin, with an offline-first architecture.
 Full Stack Web Developer Intern
 
 Adacto | Adiacent · Empoli, Italy
 
-<text>November 2022 – April 2023</text>
+November 2022 – April 2023
 
-Developed and maintained web templates and backend APIs using Laravel.
-Built reusable frontend components with Next.js.
-Integrated frontend components and applications into Drupal-based projects.
+Contributed to web development projects, gaining hands-on experience in full stack development and CMS integration.
+
+Key Responsibilities & Contributions
+
+Developed and maintained dynamic web templates and backend functionality using Laravel.
+Designed and implemented reusable frontend components with Next.js.
+Integrated custom frontend components and applications into Drupal-based websites.
+Worked across frontend and backend development tasks in collaborative project environments.
+
 🌟 Selected Professional Projects
 
-A selection of enterprise applications and solutions I've contributed to at AIDIA.
-💼 Professional Projects
-
-Enterprise applications and software solutions I've contributed to at AIDIA, working across frontend development, application architecture and API integration.
-
+A selection of enterprise applications and software solutions I've contributed to at AIDIA, spanning AI, Machine Learning, business management and mobile development.
 <table>
 <tr>
 <td width="50%" valign="top">
