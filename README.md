@@ -45,7 +45,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### 🎨 Frontend Development
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,vite,html,css,sass&perline=5" />
+</div>
 
 **UI & Styling:** `Tailwind CSS` · `Material UI` · `PrimeVue` · `Vuetify` · `Bootstrap`
 
@@ -53,7 +55,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### ⚙️ Backend Development
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python&perline=5" />
+</div>
 
 **APIs & Real-time:** `REST APIs` · `Spring Data JPA` · `Streaming` · `Pusher`
 
@@ -64,7 +68,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### 📱 Mobile Development
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ionic&perline=5" />
+</div>
 
 * **Android:** `MVVM` · `Room` · `Coroutines` · `Flow` · `Retrofit` · `Hilt` · `DataWedge`
 * **Cross-platform:** `Ionic` · `Capacitor`
@@ -73,7 +79,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### 🧩 State, Validation & Testing
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=redux&perline=5" />
+</div>
 
 * **State Management:** `TanStack Query` · `Zustand` · `Jotai` · `Pinia`
 * **Validation & QA:** `Zod` · `Playwright` · `ESLint` · `Prettier`
@@ -85,7 +93,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### 🗄️ Databases & Cloud
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=mysql,firebase&perline=5" />
+</div>
 
 **Data & Hosting:** `MySQL` · `Firebase` · `Firebase Hosting`
 
@@ -93,7 +103,9 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <td width="50%" valign="top">
 
 #### 🐳 DevOps & Tools
-<img src="https://skillicons.dev" />
+<div align="center">
+<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,idea&perline=5" />
+</div>
 
 **Infra & CMS:** `Docker Compose` · `Traefik` · `Caddy` · `Drupal` · `WordPress`
 
