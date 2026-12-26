@@ -365,27 +365,16 @@ Web application for searching and discovering movies and TV series powered by th
 
 ### 📈 GitHub Statistics
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=alessiopretelli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alessiopretelli&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br/>
+<a href="https://github.com/alessiopretelli">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=alessiopretelli&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+</a>
+<a href="https://github.com/alessiopretelli">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alessiopretelli&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+</a>
 
 ### 🔥 Contribution Streak
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=alessiopretelli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 <br/>
-
-### 🐍 Contribution Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alessiopretelli/alessiopretelli/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/alessiopretelli/alessiopretelli/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
 </div>
-
-
-<div align="center">
-
