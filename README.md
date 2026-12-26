@@ -11,11 +11,11 @@
 
 <br/>
 
-<a href="https://linkedin.com">
-  <img src="https://shields.io" alt="LinkedIn" />
+<a href="https://www.linkedin.com/in/alessio-pretelli-a79121215">
+<img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:alessio.pretelli96@gmail.com">
-  <img src="https://shields.io" alt="Email" />
+<img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br/><br/>
