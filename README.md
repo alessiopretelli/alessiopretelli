@@ -1,73 +1,63 @@
 <div align="center">
 
-👋 Hey, I'm Alessio Pretelli
-Full Stack Developer · Frontend Specialist
+# 👋 Hey, I'm Alessio Pretelli
+### Full Stack Developer · Frontend Specialist
 
-TypeScript · React · Next.js · Vue · Nuxt
+`TypeScript` · `React` · `Next.js` · `Vue` · `Nuxt`
 
-📍 Empoli, Florence, Italy 🇮🇹
+📍 **Empoli, Florence, Italy** 🇮🇹
 
-I build modern web and mobile applications, turning complex requirements into intuitive, scalable and reliable software.
+*I build modern web and mobile applications, turning complex requirements into intuitive, scalable, and reliable software.*
 
 <br/>
 
-<a href="https://www.linkedin.com/in/alessio-pretelli-a79121215">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<a href="https://linkedin.com">
+  <img src="https://shields.io" alt="LinkedIn" />
 </a>
 <a href="mailto:alessio.pretelli96@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://shields.io" alt="Email" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=2" width="100%" />
+<img src="https://vercel.app" width="100%" />
 
 </div>
 
-🚀 About Me
+## 🚀 About Me
 
-I'm a Full Stack Developer at AIDIA, with professional experience in web and mobile application development since 2022.
+I'm a **Full Stack Developer** at **AIDIA**, building web and mobile applications since 2022. While my core focus is **frontend engineering** (`TypeScript`, `React`, `Next.js`, `Vue`, `Nuxt`), I work across the entire stack with `Laravel`, `Spring Boot`, and native Android (`Kotlin`).
 
-My main specialization is frontend engineering, working primarily with TypeScript, React, Next.js, Vue and Nuxt. I also have backend experience with Laravel and Spring Boot, allowing me to work across the entire application stack.
+Throughout my career, I've contributed to enterprise-grade, multi-tenant platforms spanning **AI assistants**, **Machine Learning products**, **CRM systems**, and **document management solutions**.
 
-Throughout my professional experience, I've contributed to several enterprise-grade, multi-tenant platforms, including AI assistants, Machine Learning solutions, CRM systems and document management applications.
+### What I Do
+* 🎨 **Frontend Engineering** — Building responsive, maintainable, and user-friendly interfaces.
+* 🏗️ **Application Architecture** — Designing scalable architectures and reusable component systems.
+* 🔌 **API & Real-Time Integration** — Connecting frontends with REST APIs, RBAC auth flows, and streaming services.
+* 🤖 **AI & Machine Learning** — Developing interfaces for AI-powered assistants and visual ML platforms.
+* 📱 **Mobile Development** — Building offline-first native Android applications with `Kotlin`.
+* 🧪 **Code Quality** — Writing clean, testable code and implementing end-to-end automated tests.
 
-I also enjoy exploring mobile development, currently working on a native Android application built with Kotlin.
+---
 
-What I do
-🎨 Frontend Engineering — Building responsive, maintainable and user-friendly interfaces.
-🏗️ Application Architecture — Developing scalable applications and reusable component systems.
-🔌 API Integration — Connecting frontend applications with REST APIs and real-time services.
-🤖 AI & Machine Learning — Contributing to AI-powered products and visual ML platforms.
-📱 Mobile Development — Building native Android applications with Kotlin.
-🧪 Code Quality — Writing maintainable code and implementing automated testing.
-
-🛠️ Tech Stack & Tools
-
-Technologies and tools I use to design, develop and maintain modern software applications.
+## 🛠️ Tech Stack & Tools
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🎨 Frontend Development
+#### 🎨 Frontend Development
+<img src="https://skillicons.dev" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nuxtjs,vite,html,css,sass" />
-
-UI & Styling
-
-Tailwind CSS · Material UI · PrimeVue · Vuetify · Bootstrap
+**UI & Styling:** `Tailwind CSS` · `Material UI` · `PrimeVue` · `Vuetify` · `Bootstrap`
 
 </td>
 <td width="50%" valign="top">
 
-⚙️ Backend Development
+#### ⚙️ Backend Development
+<img src="https://skillicons.dev" />
 
-<img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python" />
-
-APIs & Integration
-
-REST APIs · Spring Data JPA · Real-time Streaming · Pusher
+**APIs & Real-time:** `REST APIs` · `Spring Data JPA` · `Streaming` · `Pusher`
 
 </td>
 </tr>
@@ -75,30 +65,20 @@ REST APIs · Spring Data JPA · Real-time Streaming · Pusher
 <tr>
 <td width="50%" valign="top">
 
-🧩 State Management & Validation
+#### 📱 Mobile Development
+<img src="https://skillicons.dev" />
 
-State Management
-
-TanStack Query · Zustand · Jotai · Pinia
-
-Data Validation
-
-Zod
+* **Android:** `MVVM` · `Room` · `Coroutines` · `Flow` · `Retrofit` · `Hilt` · `DataWedge`
+* **Cross-platform:** `Ionic` · `Capacitor`
 
 </td>
 <td width="50%" valign="top">
 
-📱 Mobile Development
+#### 🧩 State, Validation & Testing
+<img src="https://skillicons.dev" />
 
-<img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ionic" />
-
-Android
-
-MVVM · Room · Coroutines · Flow · Retrofit · Hilt · DataWedge
-
-Cross-platform
-
-Ionic · Capacitor
+* **State Management:** `TanStack Query` · `Zustand` · `Jotai` · `Pinia`
+* **Validation & QA:** `Zod` · `Playwright` · `ESLint` · `Prettier`
 
 </td>
 </tr>
@@ -106,118 +86,98 @@ Ionic · Capacitor
 <tr>
 <td width="50%" valign="top">
 
-🗄️ Databases & Services
+#### 🗄️ Databases & Cloud
+<img src="https://skillicons.dev" />
 
-<img src="https://skillicons.dev/icons?i=mysql,firebase" />
-
-MySQL · Firebase
-
-</td>
-<td width="50%" valign="top">
-
-🐳 DevOps & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux" />
-
-Docker Compose · Traefik · Caddy · Firebase Hosting
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-🧪 Testing & Code Quality
-
-Playwright · ESLint · Prettier
+**Data & Hosting:** `MySQL` · `Firebase` · `Firebase Hosting`
 
 </td>
 <td width="50%" valign="top">
 
-🌐 CMS & Development Tools
+#### 🐳 DevOps & Tools
+<img src="https://skillicons.dev" />
 
-<img src="https://skillicons.dev/icons?i=wordpress,vscode,idea" />
-
-Drupal · WordPress · VS Code · IntelliJ IDEA
+**Infra & CMS:** `Docker Compose` · `Traefik` · `Caddy` · `Drupal` · `WordPress`
 
 </td>
 </tr>
 </table>
 
-💼 Professional Experience
-Full Stack Developer
+---
 
-AIDIA S.r.l. · Florence, Italy
+## 💼 Work Experience
 
-May 2023 – Present
+### 🚀 [Full Stack Developer] @ **AIDIA S.r.l.**
+📍 *Florence, Italy* | 📅 `May 2023 – Present`
 
-Working on the development of enterprise-grade, multi-tenant applications, contributing primarily to frontend engineering while also working across backend integrations and mobile development.
+> Developing enterprise-grade, multi-tenant web and mobile applications across frontend, backend integrations, and native Android.
 
-Key Responsibilities & Contributions
+<details>
+<summary><b>🔍 View Key Responsibilities & Tech Stack</b></summary>
+<br>
 
-Frontend Engineering: Develop modern web applications using React, Next.js, Vue, Nuxt and TypeScript, focusing on scalable architectures and maintainable code.
-UI Architecture: Build reusable components, shared design systems and complex application interfaces.
-API & Backend Integration: Integrate REST APIs, authentication flows, role-based access control and real-time communication features.
-Enterprise Solutions: Contribute to the development of AI-powered platforms, Machine Learning products, document management systems and multi-tenant CRM applications.
-Mobile Development: Design and develop a native Android warehouse management application using Kotlin, with an offline-first architecture.
-Full Stack Web Developer Intern
+* **Frontend Engineering:** Modern web apps with `React`, `Next.js`, `Vue`, `Nuxt`, and `TypeScript`.
+* **UI Architecture:** Reusable components, shared design systems, and complex interfaces.
+* **API & Backend Integration:** REST APIs, authentication flows, role-based access control, and real-time features.
+* **Enterprise Solutions:** AI-powered platforms, ML products, document management systems, and multi-tenant CRMs.
+* **Mobile Development:** Native Android warehouse management app in `Kotlin` (offline-first architecture).
 
-Adacto | Adiacent · Empoli, Italy
+</details>
 
-November 2022 – April 2023
+---
 
-Contributed to web development projects, gaining hands-on experience in full stack development and CMS integration.
+### 💻 Full Stack Web Developer Intern @ **Adacto | Adiacent**
+📍 *Empoli, Italy* | 📅 `November 2022 – April 2023`
 
-Key Responsibilities & Contributions
+> Hands-on experience in full stack web development, reusable components, and enterprise CMS integration.
 
-Developed and maintained dynamic web templates and backend functionality using Laravel.
-Designed and implemented reusable frontend components with Next.js.
-Integrated custom frontend components and applications into Drupal-based websites.
-Worked across frontend and backend development tasks in collaborative project environments.
+<details>
+<summary><b>🔍 View Key Responsibilities & Tech Stack</b></summary>
+<br>
 
-🌟 Selected Professional Projects
+* **Backend & Templating:** Dynamic web templates and backend logic using `Laravel`.
+* **Frontend:** Reusable frontend components built with `Next.js`.
+* **CMS Integration:** Custom frontend applications integrated into `Drupal`-based websites.
+* **Collaboration:** Cross-functional frontend and backend tasks in team environments.
 
-A selection of enterprise applications and software solutions I've contributed to at AIDIA, spanning AI, Machine Learning, business management and mobile development.
+</details>
+
+---
+
+## 🌟 Selected Professional Projects
+
+A selection of enterprise applications and software solutions I've contributed to at **AIDIA**.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-📱 Android Warehouse Management
+#### 📱 Android Warehouse Management
+*Native Mobile Application* · ![Ongoing](https://shields.io)
 
-Native Mobile Application
+Offline-first Android app for warehouse management in a medical laboratory, built for Zebra devices.
 
-ONGOING
+**My contribution:**
+* Native Android development
+* Offline data persistence & sync
+* Hardware barcode/DataWedge integration
 
-Offline-first Android application for warehouse management in a medical laboratory, designed for Zebra devices.
-
-My contribution
-
-Native Android development
-Offline data persistence and synchronization
-Device integration
-
-Tech stack
-
-Kotlin MVVM Room Coroutines Retrofit Hilt DataWedge
+**Stack:** `Kotlin` `MVVM` `Room` `Coroutines` `Retrofit` `Hilt` `DataWedge`
 
 </td>
 <td width="50%" valign="top">
 
-🤖 AI Assistant Platform
+#### 🤖 AI Assistant Platform
+*Enterprise AI Solution*
 
-Enterprise AI Solution
+Web platform for AI-powered assistants with real-time streaming responses and embeddable chatbots.
 
-Web platform for AI-powered assistants, featuring real-time streaming responses and embeddable chatbots for external websites.
+**My contribution:**
+* Frontend architecture & development
+* Real-time streaming integration
+* Embeddable chatbot widget UI
 
-My contribution
-
-Frontend development
-Streaming response integration
-Chatbot interface development
-
-Tech stack
-
-Next.js React TypeScript TanStack Query Zustand
+**Stack:** `Next.js` `React` `TypeScript` `TanStack Query` `Zustand`
 
 </td>
 </tr>
@@ -225,41 +185,70 @@ Next.js React TypeScript TanStack Query Zustand
 <tr>
 <td width="50%" valign="top">
 
-🧠 Machine Learning SaaS
+#### 🧠 Machine Learning SaaS
+*No-code ML Platform*
 
-No-code ML Platform
+Visual platform for designing neural networks and monitoring Machine Learning training metrics.
 
-Visual platform for designing neural networks and monitoring Machine Learning model metrics.
+**My contribution:**
+* Visual neural network node editor
+* Interactive monitoring dashboards
+* Real-time data visualization
 
-My contribution
-
-Visual neural network editor
-Interactive dashboards
-Data visualization
-
-Tech stack
-
-React TypeScript Vite React Flow ECharts Material UI Docker
+**Stack:** `React` `TypeScript` `Vite` `React Flow` `ECharts` `Material UI` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-📂 Document Management Platform
+#### 📂 Document Management Platform
+*Multi-tenant Enterprise Solution*
 
-Multi-tenant Enterprise Solution
+Enterprise document management system featuring shared design systems and strict schema validation.
 
-Document management platform with reusable design components and structured data validation.
+**My contribution:**
+* Frontend development & Design System
+* API integration & data validation
+* Automated E2E testing
 
-My contribution
+**Stack:** `Nuxt 4` `Vue` `TypeScript` `PrimeVue` `Zod` `Playwright`
 
-Frontend development
-Design system implementation
-API integration and data validation
-Automated testing
+</td>
+</tr>
+</table>
 
-Tech stack
+<details>
+<summary><b>➕ View 4 more enterprise projects (CRM, Environmental, Industrial AI, E-commerce)</b></summary>
+<br>
 
-Nuxt 4 Vue TypeScript PrimeVue Zod Playwright
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏢 Real Estate CRM
+*Multi-tenant Business Application*
+
+CRM platform for real estate management with multi-role interfaces and real-time notifications.
+
+**My contribution:**
+* Multi-role UI development
+* Real-time messaging & notifications
+* IT/EN internationalization (i18n)
+
+**Stack:** `Nuxt 3` `TypeScript` `Pinia` `PrimeVue` `Pusher`
+
+</td>
+<td width="50%" valign="top">
+
+#### ♻️ Environmental Management Platform
+*Industry-specific Management Software*
+
+Software for managing laboratory samples, chemical analysis, quotations, and waste disposal workflows.
+
+**My contribution:**
+* Complex business workflow UI
+* Frontend development & integration
+
+**Stack:** `Nuxt 3` `TypeScript` `Pinia` `Vuetify` `Docker`
 
 </td>
 </tr>
@@ -267,177 +256,101 @@ Nuxt 4 Vue TypeScript PrimeVue Zod Playwright
 <tr>
 <td width="50%" valign="top">
 
-🏢 Real Estate CRM
-
-Multi-tenant Business Application
-
-CRM platform for real estate management, featuring multi-role interfaces and real-time communication.
-
-My contribution
-
-Multi-role interface development
-Real-time messaging and notifications
-Italian and English localization
-
-Tech stack
-
-Nuxt 3 TypeScript Pinia PrimeVue Pusher
-
-</td>
-<td width="50%" valign="top">
-
-♻️ Environmental Management Platform
-
-Industry-specific Management Software
-
-Platform for managing environmental workflows, including laboratory samples, analysis, quotations and waste disposal.
-
-My contribution
-
-Business workflow implementation
-Frontend development
-Application integration
-
-Tech stack
-
-Nuxt 3 TypeScript Pinia Vuetify Docker
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-🔍 AI Visual Inspection Platform
-
-Industrial Quality Control
+#### 🔍 AI Visual Inspection Platform
+*Industrial Quality Control*
 
 Web interfaces for AI-powered visual inspection and quality control in industrial manufacturing.
 
-My contribution
+**My contribution:**
+* Frontend interface development
+* Dockerized environment integration
 
-Frontend interface development
-Integration within a Docker-based environment
-
-Tech stack
-
-Next.js React Docker
+**Stack:** `Next.js` `React` `Docker`
 
 </td>
 <td width="50%" valign="top">
 
-📦 E-commerce Shipping Automation
+#### 📦 E-commerce Shipping Automation
+*Shipping & Logistics Solution*
 
-Shipping & Logistics Solution
+Platform for automating e-commerce shipping workflows and multi-courier integrations.
 
-Application for managing e-commerce shipping workflows and courier integrations.
+**My contribution:**
+* Shipping workflows & courier APIs
+* Role-based auth & lazy loading
 
-My contribution
-
-Shipping workflow development
-Courier API integrations
-Role-based authentication
-Lazy loading optimization
-
-Tech stack
-
-Vue.js Firebase Hosting
+**Stack:** `Vue.js` `Firebase Hosting`
 
 </td>
 </tr>
 </table>
 
-🧑‍💻 Personal Projects
+</details>
 
-Independent projects developed to explore technologies, build practical solutions and improve my software development skills.
+---
+
+## 🧑‍💻 Personal Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-📝 LavelloList
+#### 📝 LavelloList
+*Task & Memo Management API*
 
-Task & Memo Management API
+RESTful API for managing personal tasks and memos with user registration and JWT authentication.
 
-RESTful API for managing personal tasks and memos, with user registration and authentication.
+**Stack:** `Java` `Spring Boot` `Spring Data JPA` `MySQL`
 
-Tech stack
+<br/>
 
-Java Spring Boot Spring Data JPA MySQL
-
-![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat&logo=github&logoColor=white)
+<a href="https://github.com">
+  <img src="https://shields.io" alt="Source Code" />
+</a>
 
 </td>
 <td width="50%" valign="top">
 
-🎬 BoolFlix
+#### 🎬 BoolFlix
+*Movie & TV Discovery App*
 
-Movie & TV Discovery App
+Web application for searching and discovering movies and TV series powered by the TMDB API.
 
-Web application for searching and discovering movies and TV series, powered by the TMDB API.
+**Stack:** `Vue.js` `JavaScript` `Axios` `TMDB API`
 
-Tech stack
+<br/>
 
-Vue.js JavaScript Axios TMDB API
-
-![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat&logo=github&logoColor=white)
+<a href="https://github.com">
+  <img src="https://shields.io" alt="Source Code" />
+</a>
 
 </td>
 </tr>
 </table>
 
-🎓 Education
+---
 
-Higher Technical Education – Software Systems Development
+## 🎓 Education
 
-ITS BYTE21 · Fondazione VITA, Pontedera, Italy
+* **Higher Technical Education – Software Systems Development**  
+  **ITS BYTE21 · Fondazione VITA** · 📍 *Pontedera, Italy* | `October 2021 – [2023]`
 
-October 2021 – [Graduation year]
+* **Full Stack Web Development** (`700 hours` Intensive Bootcamp)  
+  **Boolean** · 📍 *Online* | `January 2021 – July 2021`
 
-Full Stack Web Development
+* **High School Diploma – Applied Sciences**  
+  **Liceo Scientifico Il Pontormo** · 📍 *Empoli, Italy* | `2016`
 
-Boolean · Online
+---
 
-January 2021 – July 2021 · 700 hours
+## 🌍 Languages
 
-High School Diploma – Applied Sciences
+* 🇮🇹 **Italian** — `Native`
+* 🇬🇧 **English** — `B2 Certified`
 
-Liceo Scientifico Il Pontormo · Empoli, Italy
+---
 
-2016
-
-🌍 Languages
-🇮🇹 Italian — Native
-🇬🇧 English — B2 Certified
-📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=alessiopretelli&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alessiopretelli&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=alessiopretelli&theme=tokyonight&hide_border=true" />
-
-</div>
+## 📊 GitHub Overview
 
 <div align="center">
 
-🤝 Let's build something great together!
-
-I'm always open to connecting with developers, discussing new technologies and exploring interesting opportunities.
-
-<a href="mailto:alessio.pretelli96@gmail.com">
-<img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/alessio-pretelli-a79121215">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-Thanks for visiting my profile! ⭐
-
-</div>
