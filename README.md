@@ -321,12 +321,6 @@ RESTful API for managing personal tasks and memos with user registration and JWT
 
 **Stack:** `Java` `Spring Boot` `Spring Data JPA` `MySQL`
 
-<br/>
-
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Source Code" />
-</a>
-
 </td>
 <td width="50%" valign="top">
 
@@ -336,12 +330,6 @@ RESTful API for managing personal tasks and memos with user registration and JWT
 Web application for searching and discovering movies and TV series powered by the TMDB API.
 
 **Stack:** `Vue.js` `JavaScript` `Axios` `TMDB API`
-
-<br/>
-
-<a href="https://github.com">
-  <img src="https://shields.io" alt="Source Code" />
-</a>
 
 </td>
 </tr>
@@ -370,6 +358,34 @@ Web application for searching and discovering movies and TV series powered by th
 ---
 
 ## 📊 GitHub Overview
+
+> 💡 *Note: Most of my daily enterprise work (Next.js, Nuxt, Kotlin, Laravel) lives in private company repositories. Below is a snapshot of my public activity.*
+
+<div align="center">
+
+### 📈 GitHub Statistics
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=alessiopretelli&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alessiopretelli&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+### 🔥 Contribution Streak
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=alessiopretelli&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+### 🐍 Contribution Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alessiopretelli/alessiopretelli/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/alessiopretelli/alessiopretelli/output/github-contribution-grid-snake-dark.svg" />
+</picture>
+
+</div>
+
 
 <div align="center">
 
