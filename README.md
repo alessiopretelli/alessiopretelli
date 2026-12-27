@@ -59,7 +59,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,python&perline=5" />
 </div>
 
-**APIs & Real-time:** `REST APIs` · `Spring Data JPA` · `Streaming` · `Pusher`
+**APIs & Real-time:** `REST APIs` · `Spring Data JPA`
 
 </td>
 </tr>
@@ -72,7 +72,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ionic&perline=5" />
 </div>
 
-* **Android:** `MVVM` · `DataWedge`
+* **Android:** `Kotlin` · `MVVM` · `DataWedge`
 
 </td>
 <td width="50%" valign="top">
@@ -83,7 +83,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 </div>
 
 * **State Management:** `TanStack Query` · `Zustand` · `Jotai` · `Pinia`
-* **Validation & QA:** `Zod` · `Playwright` · `ESLint` · `Prettier`
+* **Validation & QA:** `ESLint` · `Prettier`
 
 </td>
 </tr>
