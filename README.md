@@ -172,7 +172,7 @@ Offline-first Android app for warehouse management in a medical laboratory, buil
 * Offline data persistence & sync
 * Hardware barcode/DataWedge integration
 
-**Stack:** `Kotlin` `MVVM` `Room` `Coroutines` `Retrofit` `Hilt` `DataWedge`
+**Stack:** `Kotlin` `MVVM` `DataWedge`
 
 <div align="left">
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio&perline=5" />
