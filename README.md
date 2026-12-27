@@ -72,8 +72,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,ionic&perline=5" />
 </div>
 
-* **Android:** `MVVM` · `Room` · `Coroutines` · `Flow` · `Retrofit` · `Hilt` · `DataWedge`
-* **Cross-platform:** `Ionic` · `Capacitor`
+* **Android:** `MVVM` · `DataWedge`
 
 </td>
 <td width="50%" valign="top">
@@ -97,7 +96,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 <img src="https://skillicons.dev/icons?i=mysql,firebase&perline=5" />
 </div>
 
-**Data & Hosting:** `MySQL` · `Firebase` · `Firebase Hosting`
+**Data & Hosting:** `MySQL` · `PostgreSQL` · `Firebase` · `Firebase Hosting`
 
 </td>
 <td width="50%" valign="top">
@@ -118,7 +117,7 @@ Throughout my career, I've contributed to enterprise-grade, multi-tenant platfor
 
 ## 💼 Work Experience
 
-### 🚀 [Full Stack Developer] @ **AIDIA S.r.l.**
+### 🚀 Full Stack Developer @ **AIDIA S.r.l.**
 📍 *Florence, Italy* | 📅 `May 2023 – Present`
 
 > Developing enterprise-grade, multi-tenant web and mobile applications across frontend, backend integrations, and native Android.
@@ -229,7 +228,7 @@ Enterprise document management system featuring shared design systems and strict
 * API integration & data validation
 * Automated E2E testing
 
-**Stack:** `Nuxt 4` `Vue` `TypeScript` `PrimeVue` `Zod` `Playwright`
+**Stack:** `Nuxt 4` `Vue` `TypeScript` `PrimeVue`
 
 </td>
 </tr>
@@ -253,7 +252,7 @@ CRM platform for real estate management with multi-role interfaces and real-time
 * Real-time messaging & notifications
 * IT/EN internationalization (i18n)
 
-**Stack:** `Nuxt 3` `TypeScript` `Pinia` `PrimeVue` `Pusher`
+**Stack:** `Nuxt 3` `TypeScript` `Pinia` `PrimeVue`
 
 </td>
 <td width="50%" valign="top">
